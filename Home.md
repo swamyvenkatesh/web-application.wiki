@@ -21,4 +21,17 @@ This api allows user to update telephone number details for LRD
 
 ```
 
-### R
+
+### Request
+Content-Type must be application/json
+
+````
+--------------------------------------------------------------------------------------------
+Property                               Type                            Description
+--------------------------------------------------------------------------------------------
+telephone_number                      integer                       Telephone Number
+apps_token                            object
+api_key                               String                        API Key
+
+
+````
