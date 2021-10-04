@@ -6,7 +6,8 @@ This is for testing
 
 ## API's
 
-* [GET /v2/servers](Mongo Servers)
+
+* [GET /v2/servers](mongo)
 * [GET /v2/account/:account_num](AN)
 * [GET /v2/account/:telephone_num](TN)
 * 
