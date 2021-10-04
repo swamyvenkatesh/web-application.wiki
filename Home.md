@@ -68,9 +68,12 @@ Content-Type must be application/json
 --------------------------------------------------------------------------------------------
 Property                           Type                            Description
 --------------------------------------------------------------------------------------------
-local_acct_id                      integer                       Telephone Number
-saville_acct_id                    integer
+local_acct_id                      integer                       Local Account Number
+saville_acct_id                    integer                       Saville Account Number
 api_key                            String                        API Key
+file_content
+file_size
+file_processed_date
 
 ````
 
