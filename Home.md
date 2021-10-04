@@ -15,6 +15,9 @@ This is for testing
 * [GET /v3/lrd/:account_id](AC)
 * [PUT /v3/lrd/:account_id](TN)
 * [DELETE  /v3/lrd/:account_id]()
+* [GET  /v3/collection/:account_id]()
+* [PUT  /v2/convert_time/:time]()
+* [GET  /v2/account/:account_id:TN]()
 
 
 
