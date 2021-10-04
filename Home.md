@@ -10,10 +10,10 @@ This is for testing
 * [GET /v2/servers](mongo)
 * [GET /v2/account/:account_num](AN)
 * [GET /v2/account/:telephone_num](TN)
-* 
-* 
-* 
-* 
+* [GET /v3/lrd(TN)
+* [PUT /v3/lrd/:telephone_num](TN)
+* [GET /v2/account/:account_id](TN)
+* [PUT /v2/account/:telephone_num](TN)
 * 
 
 
