@@ -35,3 +35,7 @@ api_key                               String                        API Key
 
 
 ````
+
+### Response 
+* 200 OK
+* 4XX, 5XX
