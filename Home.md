@@ -21,7 +21,7 @@ This is for testing
 
 
 
-## PUT /v2/lrd_update/
+## PUT /v3/lrd/:telephone_num
 ### Description
 ```
 This api allows user to update telephone number details for LRD
