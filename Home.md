@@ -48,3 +48,32 @@ api_key                               String                        API Key
 ### Response 
 * 200 OK
 * 4XX, 5XX
+
+
+## PUT /v3/lrd/:account_id
+### Description
+```
+This api allows user to update trunk account mapping using saville account id
+
+- API Authentication
+  - JWT signature verification
+  - JWT validation  
+```
+
+
+### Request
+Content-Type must be application/json
+
+````
+--------------------------------------------------------------------------------------------
+Property                           Type                            Description
+--------------------------------------------------------------------------------------------
+local_acct_id                      integer                       Telephone Number
+saville_acct_id                    integer
+api_key                            String                        API Key
+
+````
+
+### Response 
+* 200 OK
+* 4XX, 5XX
