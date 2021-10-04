@@ -3,14 +3,21 @@ Welcome to the web-application wiki!
 
 This is for testing 
 ### Hello
-````
-[PUT /api/lrd](lrd update)
 
-[PUT /api/lrd/](lrd update)
+## API's
 
-````
+* PUT 
+* GET [/v2/account](AN)
+* 
+* 
+* 
+* 
+* 
+* 
 
-## /v2/lrd_update/
+
+
+## PUT /v2/lrd_update/
 ### Description
 ```
 This api allows user to update telephone number details for LRD
@@ -18,7 +25,6 @@ This api allows user to update telephone number details for LRD
 - API Authentication
   - JWT signature verification
   - JWT validation  
-
 ```
 
 
@@ -32,7 +38,6 @@ Property                               Type                            Descripti
 telephone_number                      integer                       Telephone Number
 apps_token                            object
 api_key                               String                        API Key
-
 
 ````
 
